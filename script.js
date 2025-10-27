@@ -226,3 +226,21 @@ mediaModal.addEventListener('click', (e) => {
     mediaModal.classList.remove('glitching');
   }
 });
+const menuToggle = document.querySelector('.menu-toggle');
+const navLinks = document.querySelector('.nav-links');
+
+menuToggle.addEventListener('click', () => {
+    const isOpening = !navLinks.classList.contains('nav-open'); // Check if menu is opening
+
+    navLinks.classList.toggle('nav-open');
+
+    if (isOpening) {
+        // ✅ Trigger glitch animation only when opening
+        navLinks.classList.add('glitching');
+
+        // Remove glitch effect after animation ends (after ~0.4s)
+        setTimeout(() => {
+            navLinks.classList.remove('glitching');
+        }, 400);
+    }
+});

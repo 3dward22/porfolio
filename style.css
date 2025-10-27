@@ -1076,3 +1076,76 @@ html {
         filter: none;
     }
 }
+/* ✅ Show hamburger only on mobile */
+.menu-toggle {
+    display: none;
+    font-size: 2rem;
+    color: #ff1c1c; /* blood red */
+    cursor: pointer;
+}
+
+/* ✅ Base rule: nav-links visible by default (desktop) */
+.nav-links {
+    display: flex;
+    gap: 20px;
+}
+
+/* ✅ Mobile Rules (≤768px) */
+@media (max-width: 768px) {
+    .menu-toggle {
+        display: block;
+    }
+
+    .nav-links {
+        position: absolute;
+        top: 100%;
+        left: 0;
+        width: 100%;
+        flex-direction: column;
+        align-items: center;
+        background: linear-gradient(to bottom, #1a0000, #300000);
+        display: none; /* Hidden until clicked */
+        padding: 15px 0;
+        gap: 15px;
+        opacity: 0;
+        transform: translateY(-10px);
+        transition: opacity 0.3s ease, transform 0.3s ease;
+        z-index: 999;
+    }
+
+    /* ✅ When active (menu opened) */
+    .nav-links.nav-open {
+        display: flex;
+        opacity: 1;
+        transform: translateY(0);
+    }
+
+    .nav-links a {
+        color: #ff1c1c;
+        padding: 8px;
+        width: 100%;
+        text-align: center;
+        transition: background 0.3s;
+    }
+
+    .nav-links a:hover {
+        background: rgba(255, 28, 28, 0.2);
+    }
+    
+}
+/* 🎥 Medium Glitch Animation */
+@keyframes glitchMenu {
+    0% { transform: translateX(0); filter: none; }
+    20% { transform: translateX(-3px) skewX(-2deg); filter: hue-rotate(-10deg); }
+    40% { transform: translateX(3px) skewX(2deg); filter: hue-rotate(10deg); }
+    60% { transform: translateX(-2px) skewX(-1deg); filter: hue-rotate(-5deg); }
+    80% { transform: translateX(2px) skewX(1deg); filter: hue-rotate(5deg); }
+    100% { transform: translateX(0); filter: none; }
+}
+
+/* ✅ When glitching class is active (mobile only) */
+@media (max-width: 768px) {
+    .nav-links.glitching {
+        animation: glitchMenu 0.2s linear 2; /* 0.2s per cycle, 2 repetitions */
+    }
+}
