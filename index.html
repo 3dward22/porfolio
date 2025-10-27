@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Edward | Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+</head>
+<body>
+
+    <!-- ✅ Navigation -->
+    <header class="navbar">
+        <div class="logo">Edward<span>G.</span></div>
+        <nav>
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- ✅ Hero Section -->
+    <section id="home" class="hero">
+        <div class="drip-overlay"></div>
+        <div class="hero-content">
+            <h1>Hi, I’m <span class="glitch-name" data-text="Edward">Edward</span></h1>
+            <h2>I build systems that <span>help people.</span></h2>
+            <p>Full-stack developer specializing in school clinic systems & modern web apps CHAR!!!.</p>
+            <a href="#projects" class="btn">View My Work</a>
+        </div>
+    </section>
+
+<!-- ✅ About Section -->
+<section id="about" class="about-section">
+    <div class="about-container">
+        <!-- ✅ Profile Image -->
+        <div class="about-img">
+            <img src="ror.jpg" alt="Edward Gacad">
+        </div>
+
+        <!-- ✅ About Text -->
+        <div class="about-text">
+            <h2>About <span>Me</span></h2>
+            <p>
+                I’m <strong>Edward Dwight Gacad</strong>, a passionate full-stack developer from Cebu, Philippines.
+                I specialize in building school-focused systems like SMedCare.
+                My goal is to create digital solutions that make daily tasks easier and more efficient.
+            </p>
+            <h3>Skills</h3>
+            <ul class="skills-list">
+                <li>Laravel & MySQL</li>
+                <li>Tailwind CSS</li>
+                <li>React Native / Expo</li>
+                <li>JavaScript / PHP</li>
+                <li>Real-time Apps (Pusher/Echo)</li>
+            </ul>
+        </div>
+    </div>
+</section>
+<!-- ✅ Projects Section -->
+<section id="projects" class="projects-section">
+    <h2 class="section-title">My <span>Hobbies</span></h2>
+
+    <div class="projects-container">
+        <!-- Project Card 1 -->
+        <!-- ✅ Project Card 1 (Music) -->
+    <div class="project-card">
+      <h3>Music</h3>
+      <p>Click the button to play or stop the music that inspires me.</p>
+      <button id="musicBtn" class="project-btn">▶ Play Music</button>
+      <audio id="musicPlayer" src="musec.mp3"></audio>
+    </div>
+
+
+        <!-- Project Card 2 -->
+      <div class="project-card">
+          <h3>Photography</h3>
+          <p>Images of my school life and friends.</p>
+          <button id="photoBtn" class="project-btn">📸 ROAR!</button>
+      </div>
+
+
+        <!-- Project Card 3 -->
+
+<div class="project-card">
+  <h3>Surprise!</h3>
+  <p>CLICK THE BUTTON TO SEE THE SURPRISE!</p>
+  <button id="surpriseBtn" class="project-btn">🎁 CLICK ME!!!!</button>
+  <small class="scare-hint" aria-hidden="true">⚠️ Only click at your own risk</small>
+</div>
+
+
+</section>
+
+<!-- ✅ Video Section -->
+<section id="videos" class="video-section">
+    <h2 class="section-title">TIKTOK <span>Videos</span></h2>
+
+    <div class="video-grid">
+        <!-- Example Video Card -->
+        <div class="video-card" data-video="cat.mp4">
+            <video src="cat.mp4" muted></video>
+            <h3>CAT DANCING</h3>
+        </div>
+
+        <div class="video-card" data-video="rabit.mp4">
+            <video src="rabit.mp4" muted></video>
+            <h3>RABBIT!!!</h3>
+        </div>
+
+        <div class="video-card" data-video="black.mp4">
+            <video src="black.mp4" muted></video>
+            <h3>A wise man once said.</h3>
+        </div>
+    </div>
+</section>
+
+<!-- ✅ Contact Section -->
+<section id="contact" class="contact-section">
+    <div class="creepy-bg-text">PLEASE DON'T!</div>
+    <h2 class="section-title">Get in <span>Touch</span></h2>
+    <p>If you’d like to collaborate, hire me, or ask a question, feel free to reach out!</p>
+
+    <div class="contact-buttons">
+        <a href="mailto:gacad.edwarddwight@llcc.edu.ph" class="contact-btn">📧 Email Me</a>
+        <a href="https://github.com/3dward22" target="_blank" class="contact-btn">💻 GitHub</a>
+        <a href="https://www.facebook.com/edward.dwight.2025/" target="_blank" class="contact-btn">📘 Check my Fb</a>
+    </div>
+</section>
+<!-- ✅ Photo Gallery Modal -->
+<div id="photoModal" class="photo-modal">
+    <div class="photo-content">
+        <span id="closeGallery" class="close-btn">&times;</span>
+        <img id="galleryImage" src="photo1.jpg" alt="Gallery Photo">
+        <p id="galleryCaption" class="gallery-caption">Your caption here...</p>
+        <div class="gallery-controls">
+            <button id="prevPhoto">⟵ Prev</button>
+            <button id="nextPhoto">Next ⟶</button>
+        </div>
+    </div>
+</div>
+
+<!-- 🎁 Surprise Modal -->
+<div id="surpriseModal" class="photo-modal">
+    <div class="photo-content">
+        <span id="closeSurprise" class="close-btn">&times;</span>
+        <h2>🎉 Surprise! 🎉</h2>
+        <img src="surprise.gif" alt="Surprise" class="surprise-img">
+        <p>You’re doing an awesome job, keep going! 🔥💻</p>
+    </div>
+</div>
+<!-- 😱 Jumpscare Overlay -->
+<div id="jumpscareModal" class="jumpscare-modal" aria-hidden="true">
+  <img class="jumpscare-img" src="jumpscare.gif" alt="Jumpscare">
+  <audio id="jumpscareSound" src="skrem.mp3"></audio>
+
+  <!-- Blood overlay & Gotcha text (hidden until triggered) -->
+  <div id="bloodOverlay" class="blood-overlay" aria-hidden="true"></div>
+  <div id="gotchaText" class="gotcha" aria-hidden="true">GOTCHA 😈</div>
+</div>
+<!-- 🎬 Video Modal -->
+<div id="videoModal" class="video-modal">
+    <div class="video-wrapper">
+        <span id="closeVideo" class="close-btn">&times;</span>
+        <video id="modalVideo" controls autoplay></video>
+    </div>
+</div>
+
+<!-- ✅ Footer -->
+<footer class="footer">
+    <p>© 2025 Edward Gacad • Built with ❤️ using HTML, CSS & JS</p>
+</footer>
+
+<script src="script.js"></script>
+<!-- ✅ Scroll to Top Button -->
+<button id="scrollTopBtn">↑</button>
+
+
+
+</body>
+</html>
